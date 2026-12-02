@@ -1,0 +1,13 @@
+{
+  "name": "iphone-15-specs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple page displaying iPhone 15 specifications",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
